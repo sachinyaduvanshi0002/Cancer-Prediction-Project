@@ -1,4 +1,4 @@
-# 🩺 Cancer Prediction using Machine Learning
+# 🧠 AI Powered Cancer Prediction Project
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Project-green)
@@ -52,8 +52,8 @@ This project was created as part of my **AI & Generative AI Internship**.
 Cancer-Prediction-Project/
 │
 ├── Cancer_Prediction.ipynb
-├── README.md
-└── dataset.csv
+├── Dataset.csv
+└── README.md
 ```
 
 ---
